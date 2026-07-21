@@ -8,6 +8,7 @@ public class App
 {
     public void testA()
     {
-    int i=10;	
+    int i=124;
+    int j=13;
     }
 }
