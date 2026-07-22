@@ -1,2 +1,4 @@
 HI New file from remote feature branch 
 changes done in working copy
+HI New file from remote feature branch
+changes done from other user
